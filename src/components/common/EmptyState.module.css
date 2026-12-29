@@ -1,0 +1,17 @@
+.wrap {
+  display: grid;
+  gap: 14px;
+  justify-items: start;
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+  padding: clamp(24px, 4vw, 36px);
+}
+
+.wrap h1 {
+  font-size: 1.5rem;
+}
+
+.wrap p {
+  color: var(--muted);
+}

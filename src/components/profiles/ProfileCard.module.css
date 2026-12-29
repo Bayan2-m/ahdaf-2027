@@ -1,0 +1,37 @@
+.card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  text-align: start;
+  padding: 14px 16px;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  transition: border-color 0.2s var(--ease), background-color 0.2s var(--ease);
+}
+
+.card:hover {
+  border-color: var(--accent);
+  background: var(--surface-muted);
+}
+
+.text {
+  display: grid;
+  gap: 2px;
+  flex: 1;
+}
+
+.text strong {
+  font-size: 1.05rem;
+}
+
+.text small {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.arrow {
+  color: var(--muted);
+  flex-shrink: 0;
+}

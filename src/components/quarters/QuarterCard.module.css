@@ -1,0 +1,42 @@
+.card {
+  display: grid;
+  gap: 10px;
+  align-content: start;
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  box-shadow: inset 0 4px 0 var(--quarter-color), var(--shadow);
+  padding: 22px;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.label {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.card h3 {
+  font-size: 1.3rem;
+  margin-top: 2px;
+}
+
+.meta {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.progress {
+  display: grid;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.action {
+  justify-self: start;
+  margin-top: 8px;
+}

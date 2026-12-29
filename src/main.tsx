@@ -15,7 +15,7 @@ if (!rootElement) throw new Error('Root element #root was not found');
 
 createRoot(rootElement).render(
   <StrictMode>
-    <BrowserRouter>
+    <BrowserRouter basename="/ahdaf-2027">
       <ProfileProvider>
         <UserDataProvider>
           <App />

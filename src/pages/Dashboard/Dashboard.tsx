@@ -105,7 +105,7 @@ export default function Dashboard() {
       <section aria-labelledby="quarters-heading">
         <div className={styles.sectionTitle}>
           <h2 id="quarters-heading">الأرباع الأربعة</h2>
-          <Link to="/quarters">عرض التفاصيل</Link>
+        
         </div>
         <div className={styles.quarters} style={{ marginTop: 16 }}>
           {QUARTERS.map((quarter) => (
